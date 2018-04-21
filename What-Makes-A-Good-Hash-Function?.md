@@ -1,4 +1,4 @@
-> Copyright©mcmonster
+> Copyright©mcmonster <br />
 What makes a good hash function? The desired properties of a hash function are:
 * Runs in O(1) time
 * Uniformly distributed among the universe of keys
