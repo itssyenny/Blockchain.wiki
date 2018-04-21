@@ -1,1 +1,1 @@
-notes by Syn
+Notes by Syn ©
